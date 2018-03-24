@@ -53,7 +53,7 @@ article{
 
 <article>
 <h1>About Us</h1>
-<p>Paywaves(pvt)Ltd is afull service digital agency based in Harare,Zimbabwe and whose focus areas are Web development,Mobile applications development,Accounting systems,Payroll systems and ERP Development and Management. From the inception of an idea through delivery of the final product, we have the experience,creativity and technicalknow-how for every project that we work on.
+<p>Paywaves(pvt)Ltd is a full service digital agency based in Harare,Zimbabwe and whose focus areas are Web development,Mobile applications development,Accounting systems,Payroll systems and ERP Development and Management. From the inception of an idea through delivery of the final product, we have the experience,creativity and technical know-how for every project that we work on.
 
 <br>
 <h1>Our Vision</h1>
