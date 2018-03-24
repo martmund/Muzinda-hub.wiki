@@ -9,7 +9,7 @@
  }
 
 header,footer{
-      padding:1em;
+      padding:30px;
       color:white;
       background-color:black;
       clear:left;
@@ -20,7 +20,7 @@ nav{
     float:left;
     max-width:160px;
     margin:0;
-    padding:1em;
+    padding:30px;
 }
 
 nav ul a{
@@ -30,7 +30,7 @@ nav ul a{
 article{
      margin-left:170px;
      border-left:1px solid-gray;
-     padding:1em;
+     padding:100px;
      overflow:hidden;
 }
 
@@ -68,7 +68,7 @@ article{
 </p>
 </article>
 
-<footer>Copyright &copy paywaves.com</footer>
+<footer>Copyright@ paywaves.com</footer>
 
 </div>
 
