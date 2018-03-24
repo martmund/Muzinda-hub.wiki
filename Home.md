@@ -9,7 +9,7 @@
  }
 
 header,footer{
-      padding:30px;
+      padding:1em;
       color:white;
       background-color:black;
       clear:left;
@@ -20,7 +20,7 @@ nav{
     float:left;
     max-width:160px;
     margin:0;
-    padding:30px;
+    padding:1em;
 }
 
 nav ul a{
@@ -30,7 +30,7 @@ nav ul a{
 article{
      margin-left:170px;
      border-left:1px solid-gray;
-     padding:100px;
+     padding:1em;
      overflow:hidden;
 }
 
