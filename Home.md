@@ -38,9 +38,13 @@ header,footer{
 
 <br>
 <h1>Our Beliefs</h1>
-<p>Customer care and satisfaction
-   Paperless documentation in business
-   Continous digital innovation</p>
+<nav>
+   <ul>
+    <li><a href="#">Customer care</a></li>
+    <li><a href="#">Paperless communication</a></li>
+    <li><a href="#">Digital innovation</a></li>
+   </ul>
+</nav>
 
 <footer>Copyright@ paywaves.com</footer>
 
