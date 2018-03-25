@@ -1,21 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">>
+<html lang="en">
 <head>
    <meta charset="utf-8">
+   <link href="style.css" rel="stylesheet">
 <style>
-
-header,footer{
-      padding:30px;
-      color:white;
-      background-color:black;
-      clear:left;
-      text-align:center;
+ h1{
+    color:black;
+    text-align:left;
 }
 </style>
 </head>
 </body>
-
-<div class="container">
 
 <header>
    <h1>PAYWAVES(pvt)LTD</h1>
@@ -45,6 +40,8 @@ header,footer{
     <li><a href="#">Digital innovation</a></li>
    </ul>
 </nav>
+<br>
+<br>
 
 <footer>Copyright@ paywaves.com</footer>
 
