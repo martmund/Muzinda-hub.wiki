@@ -2,11 +2,10 @@
 <html lang="en">
 <head>
    <meta charset="utf-8">
-   <link href="style.css" rel="stylesheet">
 <style>
  h1{
-    color:black;
-    text-align:left;
+    color: black;
+    text-align: left;
 }
 </style>
 </head>
