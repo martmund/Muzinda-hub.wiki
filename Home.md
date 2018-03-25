@@ -5,7 +5,7 @@
 <style>
  h1{
     color: black;
-    text-align: left;
+    text-align: center;
 }
 </style>
 </head>
@@ -14,7 +14,6 @@
 <header>
    <h1>PAYWAVES(pvt)LTD</h1>
 </header>
-
 <nav>
     <ul>
     <li><a href="#">About Us</a></li>
