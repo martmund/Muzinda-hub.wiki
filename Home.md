@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en"> 
 <head>
    <meta charset="utf-8">
-<style>
+<style>          
  h1{
     color: black;
     text-align: left;
 }
 </style>
 </head>
-</body>
+<body>
 
 <header>
    <h1>PAYWAVES(pvt)LTD</h1>
 </header>
 <nav>
-    <ul>
+    <ul>    
     <li><a href="#">About Us</a></li>
     <li><a href="#">Our Services</a></li>
     <li><a href="#">Contact Us</a></li>
@@ -32,7 +32,7 @@
 <br>
 <h1>Our Beliefs</h1>
 <nav>
-   <ul>
+   <ul>          
     <li><a href="#">Customer care</a></li>
     <li><a href="#">Paperless communication</a></li>
     <li><a href="#">Digital innovation</a></li>
