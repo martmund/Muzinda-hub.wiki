@@ -3,17 +3,20 @@
 <head>
    <meta charset="utf-8">
 <style>          
- h1{
+ .header{
     color: black;
-    text-align: left;
+    text-align: center;
 }
 </style>
 </head>
 <body>
 
+<div class="header">
 <header>
    <h1>PAYWAVES(pvt)LTD</h1>
 </header>
+</div>
+
 <nav>
     <ul>    
     <li><a href="#">About Us</a></li>
